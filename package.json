@@ -1,0 +1,17 @@
+{
+  "name": "lease",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Subscribe a pantry recipe to a peer outbox for a bounded time.",
+  "scripts": {
+    "test": "bun test ./test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "proof": "bun evals/proof.ts",
+    "check": "bun run typecheck && bun run test && bun run proof"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.8.3"
+  }
+}
