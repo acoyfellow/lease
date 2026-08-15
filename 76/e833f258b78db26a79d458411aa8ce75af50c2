@@ -1,0 +1,21 @@
+bun.lock
+  s_fbc698c57649da::t_fea30df8e55e19 1-24
+evals/live-poll.ts
+  s_fbc698c57649da::t_e33a08995b28ff 1-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "76e833f258b78db26a79d458411aa8ce75af50c2",
+  "prompts": {},
+  "sessions": {
+    "s_fbc698c57649da": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "019ebbde-e57b-7697-94e8-b45a3f83ebdc",
+        "model": "grok-4.6"
+      },
+      "human_author": "Jordan Coeyman <jcoeyman@cloudflare.com>"
+    }
+  }
+}
